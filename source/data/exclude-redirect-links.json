@@ -1,11 +1,171 @@
 [
   {
-    "origin": "https://www.canada.ca/en/revenue-agency/services/forms-publications/tax-packages-years/general-income-tax-benefit-package/5000-g.html",
-    "destination": "/test-templates-2026/en/revenue-agency/services/forms-publications/tax-packages-years/general-income-tax-benefit-package/5000-g.html"
+    "origin": "https://www.canada.ca/en/revenue-agency/campaigns/information-kit-tax-related-scams-fraud.html",
+    "destination": "/test-templates-2026/en/revenue-agency/campaigns/information-kit-tax-related-scams-fraud.html"
   },
   {
-    "origin": "https://www.canada.ca/en/revenue-agency/services/forms-publications/td1-personal-tax-credits-returns/td1-forms-pay-received-on-january-1-later/td1.html",
-    "destination": "/test-templates-2026/en/revenue-agency/services/forms-publications/td1-personal-tax-credits-returns/td1-forms-pay-received-on-january-1-later/td1.html"
+    "origin": "https://www.canada.ca/en/revenue-agency/corporate/scams-fraud.html",
+    "destination": "/test-templates-2026/en/revenue-agency/corporate/scams-fraud.html"
+  },
+  {
+    "origin": "https://www.canada.ca/en/revenue-agency/corporate/scams-fraud/recognize-scam.html",
+    "destination": "/test-templates-2026/en/revenue-agency/corporate/scams-fraud/recognize-scam.html"
+  },
+  {
+    "origin": "https://www.canada.ca/en/revenue-agency/corporate/scams-fraud/report-scam.html",
+    "destination": "/test-templates-2026/en/revenue-agency/corporate/scams-fraud/report-scam.html"
+  },
+  {
+    "origin": "https://www.canada.ca/en/revenue-agency/campaigns/fraud-scams.html",
+    "destination": "/test-templates-2026/en/revenue-agency/campaigns/fraud-scams.html"
+  },
+  {
+    "origin": "https://www.canada.ca/en/revenue-agency/news/cra-multimedia-library/individuals-video-gallery/webinar-be-scam-smart.html",
+    "destination": "/test-templates-2026/en/revenue-agency/news/cra-multimedia-library/individuals-video-gallery/webinar-be-scam-smart.html"
+  },
+  {
+    "origin": "https://www.canada.ca/en/revenue-agency/news/cra-multimedia-library/individuals-video-gallery/webinar-be-scam-smart/awesome-new-page.html",
+    "destination": "/test-templates-2026/en/revenue-agency/news/cra-multimedia-library/individuals-video-gallery/webinar-be-scam-smart/awesome-new-page.html"
+  },
+  {
+    "origin": "https://www.canada.ca/en/revenue-agency/news/cra-multimedia-library/videos-about-underground-economy/transcript-when-nobody-cheats-everybody-wins.html",
+    "destination": "/test-templates-2026/en/revenue-agency/news/cra-multimedia-library/videos-about-underground-economy/transcript-when-nobody-cheats-everybody-wins.html"
+  },
+  {
+    "origin": "https://www.canada.ca/en/revenue-agency/news/newsroom.html",
+    "destination": "/test-templates-2026/en/revenue-agency/news/newsroom.html"
+  },
+  {
+    "origin": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2020/canada-revenue-agency-resuming-additional-activities-know-were-contacting-how-avoid-scams.html",
+    "destination": "/test-templates-2026/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2020/canada-revenue-agency-resuming-additional-activities-know-were-contacting-how-avoid-scams.html"
+  },
+  {
+    "origin": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2020/dont-get-scammed.html",
+    "destination": "/test-templates-2026/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2020/dont-get-scammed.html"
+  },
+  {
+    "origin": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2021/how-to-verify-the-cra-has-contacted-you.html",
+    "destination": "/test-templates-2026/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2021/how-to-verify-the-cra-has-contacted-you.html"
+  },
+  {
+    "origin": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2022/how-to-verify-the-cra-has-contacted-you.html",
+    "destination": "/test-templates-2026/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2022/how-to-verify-the-cra-has-contacted-you.html"
+  },
+  {
+    "origin": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2022/not-sure-cra-calling-here-how-to-find-out.html",
+    "destination": "/test-templates-2026/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2022/not-sure-cra-calling-here-how-to-find-out.html"
+  },
+  {
+    "origin": "https://www.canada.ca/en/revenue-agency/services/e-services/cra-login-services/help-cra-sign-in-services/keep-sign-in-services-secure.html",
+    "destination": "/test-templates-2026/en/revenue-agency/services/e-services/cra-login-services/help-cra-sign-in-services/keep-sign-in-services-secure.html"
+  },
+  {
+    "origin": "https://www.canada.ca/en/revenue-agency/services/e-services/cra-login-services/important-security-information.html",
+    "destination": "/test-templates-2026/en/revenue-agency/services/e-services/cra-login-services/important-security-information.html"
+  },
+  {
+    "origin": "https://www.canada.ca/en/revenue-agency/services/forms-publications/forms/rc213.html",
+    "destination": "/test-templates-2026/en/revenue-agency/services/forms-publications/forms/rc213.html"
+  },
+  {
+    "origin": "https://www.canada.ca/en/revenue-agency/news/2017/06/the_government_ofcanadacracksdownontaxcheatinginrealestatetransa.html",
+    "destination": "/test-templates-2026/en/revenue-agency/news/2017/06/the_government_ofcanadacracksdownontaxcheatinginrealestatetransa.html"
+  },
+  {
+    "origin": "https://www.canada.ca/en/revenue-agency/services/charities-giving/giving-charity-information-donors/donate-wisely-avoid-fraud.html",
+    "destination": "/test-templates-2026/en/revenue-agency/services/charities-giving/giving-charity-information-donors/donate-wisely-avoid-fraud.html"
+  },
+  {
+    "origin": "https://www.canada.ca/en/revenue-agency/services/charities-giving/giving-charity-information-donors/report-suspected-donation-scams-non-compliance.html",
+    "destination": "/test-templates-2026/en/revenue-agency/services/charities-giving/giving-charity-information-donors/report-suspected-donation-scams-non-compliance.html"
+  },
+  {
+    "origin": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/segments/tax-credits-deductions-persons-disabilities/disability-tax-credit/eligible-dtc/cumulative-effect.html",
+    "destination": "/test-templates-2026/en/revenue-agency/services/tax/individuals/segments/tax-credits-deductions-persons-disabilities/disability-tax-credit/eligible-dtc/cumulative-effect.html"
+  },
+  {
+    "origin": "https://www.canada.ca/fr/agence-revenu/campagnes/trousse-information-arnaques-fraudes-fiscales.html",
+    "destination": "/test-templates-2026/fr/agence-revenu/campagnes/trousse-information-arnaques-fraudes-fiscales.html"
+  },
+  {
+    "origin": "https://www.canada.ca/fr/agence-revenu/organisation/arnaques-fraudes.html",
+    "destination": "/test-templates-2026/fr/agence-revenu/organisation/arnaques-fraudes.html"
+  },
+  {
+    "origin": "https://www.canada.ca/fr/agence-revenu/organisation/arnaques-fraudes/reconnaitre-arnaque.html",
+    "destination": "/test-templates-2026/fr/agence-revenu/organisation/arnaques-fraudes/reconnaitre-arnaque.html"
+  },
+  {
+    "origin": "https://www.canada.ca/fr/agence-revenu/organisation/arnaques-fraudes/signaler-arnaque.html",
+    "destination": "/test-templates-2026/fr/agence-revenu/organisation/arnaques-fraudes/signaler-arnaque.html"
+  },
+  {
+    "origin": "https://www.canada.ca/fr/agence-revenu/campagnes/fraude-arnaques.html",
+    "destination": "/test-templates-2026/fr/agence-revenu/campagnes/fraude-arnaques.html"
+  },
+  {
+    "origin": "https://www.canada.ca/fr/agence-revenu/nouvelles/bibliotheque-multimedia-arc/galerie-videos-particuliers/webinaire-evitez-arnaques.html",
+    "destination": "/test-templates-2026/fr/agence-revenu/nouvelles/bibliotheque-multimedia-arc/galerie-videos-particuliers/webinaire-evitez-arnaques.html"
+  },
+  {
+    "origin": "https://www.canada.ca/fr/agence-revenu/nouvelles/bibliotheque-multimedia-arc/galerie-videos-particuliers/webinaire-evitez-arnaques/banana.html",
+    "destination": "/test-templates-2026/fr/agence-revenu/nouvelles/bibliotheque-multimedia-arc/galerie-videos-particuliers/webinaire-evitez-arnaques/banana.html"
+  },
+  {
+    "origin": "https://www.canada.ca/fr/agence-revenu/nouvelles/bibliotheque-multimedia-arc/videos-sujet-economie-clandestine/transcription-lorsque-personne-ne-fraude-tout-monde-gagne.html",
+    "destination": "/test-templates-2026/fr/agence-revenu/nouvelles/bibliotheque-multimedia-arc/videos-sujet-economie-clandestine/transcription-lorsque-personne-ne-fraude-tout-monde-gagne.html"
+  },
+  {
+    "origin": "https://www.canada.ca/fr/agence-revenu/nouvelles/salle-presse.html",
+    "destination": "/test-templates-2026/fr/agence-revenu/nouvelles/salle-presse.html"
+  },
+  {
+    "origin": "https://www.canada.ca/fr/agence-revenu/nouvelles/salle-presse/conseils-fiscaux/conseils-fiscaux-2020/agence-revenu-canada-reprend-dautres-activites-assurez-bien-lagence-qui-communique-evitez-arnaques.html",
+    "destination": "/test-templates-2026/fr/agence-revenu/nouvelles/salle-presse/conseils-fiscaux/conseils-fiscaux-2020/agence-revenu-canada-reprend-dautres-activites-assurez-bien-lagence-qui-communique-evitez-arnaques.html"
+  },
+  {
+    "origin": "https://www.canada.ca/fr/agence-revenu/nouvelles/salle-presse/conseils-fiscaux/conseils-fiscaux-2020/ne-vous-faites-pas-avoir.html",
+    "destination": "/test-templates-2026/fr/agence-revenu/nouvelles/salle-presse/conseils-fiscaux/conseils-fiscaux-2020/ne-vous-faites-pas-avoir.html"
+  },
+  {
+    "origin": "https://www.canada.ca/fr/agence-revenu/nouvelles/salle-presse/conseils-fiscaux/conseils-fiscaux-2021/comment-verifier-si-cest-bien-agence-du-revenu-du-canada-qui-communique-avec-vous.html",
+    "destination": "/test-templates-2026/fr/agence-revenu/nouvelles/salle-presse/conseils-fiscaux/conseils-fiscaux-2021/comment-verifier-si-cest-bien-agence-du-revenu-du-canada-qui-communique-avec-vous.html"
+  },
+  {
+    "origin": "https://www.canada.ca/fr/agence-revenu/nouvelles/salle-presse/conseils-fiscaux/conseils-fiscaux-2022/cmment-verifier-cest-bien-agence-du-revenu-du-canada-qui-communique-avec-vous.html",
+    "destination": "/test-templates-2026/fr/agence-revenu/nouvelles/salle-presse/conseils-fiscaux/conseils-fiscaux-2022/cmment-verifier-cest-bien-agence-du-revenu-du-canada-qui-communique-avec-vous.html"
+  },
+  {
+    "origin": "https://www.canada.ca/fr/agence-revenu/nouvelles/salle-presse/conseils-fiscaux/conseils-fiscaux-2022/vous-savez-pas-agence-appelle-voici-comment-savoir.html",
+    "destination": "/test-templates-2026/fr/agence-revenu/nouvelles/salle-presse/conseils-fiscaux/conseils-fiscaux-2022/vous-savez-pas-agence-appelle-voici-comment-savoir.html"
+  },
+  {
+    "origin": "https://www.canada.ca/fr/agence-revenu/services/services-electroniques/services-ouverture-session-arc/aide-services-ouverture-session-arc/proteger-services-ouverture-session.html",
+    "destination": "/test-templates-2026/fr/agence-revenu/services/services-electroniques/services-ouverture-session-arc/aide-services-ouverture-session-arc/proteger-services-ouverture-session.html"
+  },
+  {
+    "origin": "https://www.canada.ca/fr/agence-revenu/services/services-electroniques/services-ouverture-session-arc/renseignements-importants-securite.html",
+    "destination": "/test-templates-2026/fr/agence-revenu/services/services-electroniques/services-ouverture-session-arc/renseignements-importants-securite.html"
+  },
+  {
+    "origin": "https://www.canada.ca/fr/agence-revenu/services/formulaires-publications/formulaires/rc213.html",
+    "destination": "/test-templates-2026/fr/agence-revenu/services/formulaires-publications/formulaires/rc213.html"
+  },
+  {
+    "origin": "https://www.canada.ca/fr/agence-revenu/nouvelles/2017/06/le_gouvernement_ducanadaluttecontrelafraudefiscaledanslestransac.html",
+    "destination": "/test-templates-2026/fr/agence-revenu/nouvelles/2017/06/le_gouvernement_ducanadaluttecontrelafraudefiscaledanslestransac.html"
+  },
+  {
+    "origin": "https://www.canada.ca/fr/agence-revenu/services/organismes-bienfaisance-dons/faire-bienfaisance-renseignements-a-intention-donateurs/comment-puis-faire-facon-judicieuse-tout-evitant-fraude.html",
+    "destination": "/test-templates-2026/fr/agence-revenu/services/organismes-bienfaisance-dons/faire-bienfaisance-renseignements-a-intention-donateurs/comment-puis-faire-facon-judicieuse-tout-evitant-fraude.html"
+  },
+  {
+    "origin": "https://www.canada.ca/fr/agence-revenu/services/organismes-bienfaisance-dons/faire-bienfaisance-renseignements-a-intention-donateurs/signaler-fraudes-dons-presumees-inobservation.html",
+    "destination": "/test-templates-2026/fr/agence-revenu/services/organismes-bienfaisance-dons/faire-bienfaisance-renseignements-a-intention-donateurs/signaler-fraudes-dons-presumees-inobservation.html"
+  },
+  {
+    "origin": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/segments/deductions-credits-impot-personnes-handicapees/credit-impot-personnes-handicapees/admissible-ciph/cumulatif.html",
+    "destination": "/test-templates-2026/fr/agence-revenu/services/impot/particuliers/segments/deductions-credits-impot-personnes-handicapees/credit-impot-personnes-handicapees/admissible-ciph/cumulatif.html"
   },
   {
     "origin": "https://www.canada.ca/en/revenue-agency/campaigns/every-dollar-counts.html",
@@ -16,8 +176,12 @@
     "destination": "/test-templates-2026/en/revenue-agency/corporate/contact-information.html"
   },
   {
-    "origin": "https://www.canada.ca/en/revenue-agency/corporate/scams-fraud.html",
-    "destination": "/test-templates-2026/en/revenue-agency/corporate/scams-fraud.html"
+    "origin": "https://www.canada.ca/en/revenue-agency/new-page-1786473394175.html",
+    "destination": "/test-templates-2026/en/revenue-agency/new-page-1786473394175.html"
+  },
+  {
+    "origin": "https://www.canada.ca/en/revenue-agency/new-page-1786474071778.html",
+    "destination": "/test-templates-2026/en/revenue-agency/new-page-1786474071778.html"
   },
   {
     "origin": "https://www.canada.ca/en/revenue-agency/news/cra-multimedia-library/individuals-video-gallery.html",
@@ -28,32 +192,8 @@
     "destination": "/test-templates-2026/en/revenue-agency/news/cra-multimedia-library/podcasts.html"
   },
   {
-    "origin": "https://www.canada.ca/en/revenue-agency/services/payments.html",
-    "destination": "/test-templates-2026/en/revenue-agency/services/payments.html"
-  },
-  {
-    "origin": "https://www.canada.ca/en/revenue-agency/services/tax/prescribed-interest-rates.html",
-    "destination": "/test-templates-2026/en/revenue-agency/services/tax/prescribed-interest-rates.html"
-  },
-  {
-    "origin": "https://www.canada.ca/en/revenue-agency/services/tax/prescribed-interest-rates/2026-q3.html",
-    "destination": "/test-templates-2026/en/revenue-agency/services/tax/prescribed-interest-rates/2026-q3.html"
-  },
-  {
     "origin": "https://www.canada.ca/en/revenue-agency/old-broken-link.html",
     "destination": "/test-templates-2026/en/revenue-agency/old-broken-link.html"
-  },
-  {
-    "origin": "https://www.canada.ca/en/revenue-agency/new-page-1786473394175.html",
-    "destination": "/test-templates-2026/en/revenue-agency/new-page-1786473394175.html"
-  },
-  {
-    "origin": "https://www.canada.ca/en/services/new-page.html",
-    "destination": "/test-templates-2026/en/services/new-page.html"
-  },
-  {
-    "origin": "https://www.canada.ca/en/revenue-agency/new-page-1786474071778.html",
-    "destination": "/test-templates-2026/en/revenue-agency/new-page-1786474071778.html"
   },
   {
     "origin": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit.html",
@@ -68,8 +208,20 @@
     "destination": "/test-templates-2026/en/revenue-agency/services/child-family-benefits/canada-child-benefit/who-apply.html"
   },
   {
-    "origin": "https://www.canada.ca/en/services/taxes/income-tax.html",
-    "destination": "/test-templates-2026/en/services/taxes/income-tax.html"
+    "origin": "https://www.canada.ca/en/revenue-agency/services/forms-publications/tax-packages-years/general-income-tax-benefit-package/5000-g.html",
+    "destination": "/test-templates-2026/en/revenue-agency/services/forms-publications/tax-packages-years/general-income-tax-benefit-package/5000-g.html"
+  },
+  {
+    "origin": "https://www.canada.ca/en/revenue-agency/services/forms-publications/td1-personal-tax-credits-returns/td1-forms-pay-received-on-january-1-later/td1.html",
+    "destination": "/test-templates-2026/en/revenue-agency/services/forms-publications/td1-personal-tax-credits-returns/td1-forms-pay-received-on-january-1-later/td1.html"
+  },
+  {
+    "origin": "https://www.canada.ca/en/revenue-agency/services/payments.html",
+    "destination": "/test-templates-2026/en/revenue-agency/services/payments.html"
+  },
+  {
+    "origin": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll.html",
+    "destination": "/test-templates-2026/en/revenue-agency/services/tax/businesses/topics/payroll.html"
   },
   {
     "origin": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/sole-proprietorships-partnerships/tax-topics-partnerships.html",
@@ -84,44 +236,76 @@
     "destination": "/test-templates-2026/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/support-the-claim.html"
   },
   {
+    "origin": "https://www.canada.ca/en/revenue-agency/services/tax/prescribed-interest-rates.html",
+    "destination": "/test-templates-2026/en/revenue-agency/services/tax/prescribed-interest-rates.html"
+  },
+  {
+    "origin": "https://www.canada.ca/en/revenue-agency/services/tax/prescribed-interest-rates/2026-q3.html",
+    "destination": "/test-templates-2026/en/revenue-agency/services/tax/prescribed-interest-rates/2026-q3.html"
+  },
+  {
+    "origin": "https://www.canada.ca/en/services/new-page.html",
+    "destination": "/test-templates-2026/en/services/new-page.html"
+  },
+  {
+    "origin": "https://www.canada.ca/en/services/taxes/income-tax.html",
+    "destination": "/test-templates-2026/en/services/taxes/income-tax.html"
+  },
+  {
     "origin": "https://www.canada.ca/en/services/taxes/income-tax/personal-income-tax/who-should-file-tax.html",
     "destination": "/test-templates-2026/en/services/taxes/income-tax/personal-income-tax/who-should-file-tax.html"
-  },
-  {
-    "origin": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll.html",
-    "destination": "/test-templates-2026/en/revenue-agency/services/tax/businesses/topics/payroll.html"
-  },
-  {
-    "origin": "https://www.canada.ca/fr/agence-revenu/services/formulaires-publications/trousses-impot-toutes-annees-imposition/trousse-generale-impot-prestations/5000-g.html",
-    "destination": "/test-templates-2026/fr/agence-revenu/services/formulaires-publications/trousses-impot-toutes-annees-imposition/trousse-generale-impot-prestations/5000-g.html"
-  },
-  {
-    "origin": "https://www.canada.ca/fr/agence-revenu/services/formulaires-publications/td1-declarations-credits-impot-personnels/formulaires-td1-paies-recues-1er-janvier-apres/td1.html",
-    "destination": "/test-templates-2026/fr/agence-revenu/services/formulaires-publications/td1-declarations-credits-impot-personnels/formulaires-td1-paies-recues-1er-janvier-apres/td1.html"
   },
   {
     "origin": "https://www.canada.ca/fr/agence-revenu/campagnes/chaque-dollar-compte.html",
     "destination": "/test-templates-2026/fr/agence-revenu/campagnes/chaque-dollar-compte.html"
   },
   {
-    "origin": "https://www.canada.ca/fr/agence-revenu/organisation/coordonnees.html",
-    "destination": "/test-templates-2026/fr/agence-revenu/organisation/coordonnees.html"
+    "origin": "https://www.canada.ca/fr/agence-revenu/nouvelle-page-1786473295318.html",
+    "destination": "/test-templates-2026/fr/agence-revenu/nouvelle-page-1786473295318.html"
   },
   {
-    "origin": "https://www.canada.ca/fr/agence-revenu/organisation/arnaques-fraudes.html",
-    "destination": "/test-templates-2026/fr/agence-revenu/organisation/arnaques-fraudes.html"
-  },
-  {
-    "origin": "https://www.canada.ca/fr/agence-revenu/nouvelles/bibliotheque-multimedia-arc/galerie-videos-particuliers.html",
-    "destination": "/test-templates-2026/fr/agence-revenu/nouvelles/bibliotheque-multimedia-arc/galerie-videos-particuliers.html"
+    "origin": "https://www.canada.ca/fr/agence-revenu/nouvelle-page-1786473394176.html",
+    "destination": "/test-templates-2026/fr/agence-revenu/nouvelle-page-1786473394176.html"
   },
   {
     "origin": "https://www.canada.ca/fr/agence-revenu/nouvelles/bibliotheque-multimedia-arc/balados.html",
     "destination": "/test-templates-2026/fr/agence-revenu/nouvelles/bibliotheque-multimedia-arc/balados.html"
   },
   {
-    "origin": "https://www.canada.ca/fr/agence-revenu/services/paiements.html",
-    "destination": "/test-templates-2026/fr/agence-revenu/services/paiements.html"
+    "origin": "https://www.canada.ca/fr/agence-revenu/nouvelles/bibliotheque-multimedia-arc/galerie-videos-particuliers.html",
+    "destination": "/test-templates-2026/fr/agence-revenu/nouvelles/bibliotheque-multimedia-arc/galerie-videos-particuliers.html"
+  },
+  {
+    "origin": "https://www.canada.ca/fr/agence-revenu/organisation/coordonnees.html",
+    "destination": "/test-templates-2026/fr/agence-revenu/organisation/coordonnees.html"
+  },
+  {
+    "origin": "https://www.canada.ca/fr/agence-revenu/page-supprimee.html",
+    "destination": "/test-templates-2026/fr/agence-revenu/page-supprimee.html"
+  },
+  {
+    "origin": "https://www.canada.ca/fr/agence-revenu/services/formulaires-publications/td1-declarations-credits-impot-personnels/formulaires-td1-paies-recues-1er-janvier-apres/td1.html",
+    "destination": "/test-templates-2026/fr/agence-revenu/services/formulaires-publications/td1-declarations-credits-impot-personnels/formulaires-td1-paies-recues-1er-janvier-apres/td1.html"
+  },
+  {
+    "origin": "https://www.canada.ca/fr/agence-revenu/services/formulaires-publications/trousses-impot-toutes-annees-imposition/trousse-generale-impot-prestations/5000-g.html",
+    "destination": "/test-templates-2026/fr/agence-revenu/services/formulaires-publications/trousses-impot-toutes-annees-imposition/trousse-generale-impot-prestations/5000-g.html"
+  },
+  {
+    "origin": "https://www.canada.ca/fr/agence-revenu/services/impot/entreprises/sujets/entreprise-individuelle-societe-personnes/sujets-lies-a-impot-taxes-societes-personnes.html",
+    "destination": "/test-templates-2026/fr/agence-revenu/services/impot/entreprises/sujets/entreprise-individuelle-societe-personnes/sujets-lies-a-impot-taxes-societes-personnes.html"
+  },
+  {
+    "origin": "https://www.canada.ca/fr/agence-revenu/services/impot/entreprises/sujets/retenues-paie.html",
+    "destination": "/test-templates-2026/fr/agence-revenu/services/impot/entreprises/sujets/retenues-paie.html"
+  },
+  {
+    "origin": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/evenements-vie/faire-impots-personne-decedee/impots-depliant.html",
+    "destination": "/test-templates-2026/fr/agence-revenu/services/impot/particuliers/evenements-vie/faire-impots-personne-decedee/impots-depliant.html"
+  },
+  {
+    "origin": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/tout-votre-declaration-revenus/appuyer-la-demande.html",
+    "destination": "/test-templates-2026/fr/agence-revenu/services/impot/particuliers/sujets/tout-votre-declaration-revenus/appuyer-la-demande.html"
   },
   {
     "origin": "https://www.canada.ca/fr/agence-revenu/services/impot/taux-interet-prescrits.html",
@@ -132,16 +316,8 @@
     "destination": "/test-templates-2026/fr/agence-revenu/services/impot/taux-interet-prescrits/2026-q3.html"
   },
   {
-    "origin": "https://www.canada.ca/fr/agence-revenu/nouvelle-page-1786473295318.html",
-    "destination": "/test-templates-2026/fr/agence-revenu/nouvelle-page-1786473295318.html"
-  },
-  {
-    "origin": "https://www.canada.ca/fr/agence-revenu/page-supprimee.html",
-    "destination": "/test-templates-2026/fr/agence-revenu/page-supprimee.html"
-  },
-  {
-    "origin": "https://www.canada.ca/fr/agence-revenu/nouvelle-page-1786473394176.html",
-    "destination": "/test-templates-2026/fr/agence-revenu/nouvelle-page-1786473394176.html"
+    "origin": "https://www.canada.ca/fr/agence-revenu/services/paiements.html",
+    "destination": "/test-templates-2026/fr/agence-revenu/services/paiements.html"
   },
   {
     "origin": "https://www.canada.ca/fr/agence-revenu/services/prestations-enfants-familles/allocation-canadienne-enfants.html",
@@ -160,23 +336,7 @@
     "destination": "/test-templates-2026/fr/services/impots/impot-sur-le-revenu.html"
   },
   {
-    "origin": "https://www.canada.ca/fr/agence-revenu/services/impot/entreprises/sujets/entreprise-individuelle-societe-personnes/sujets-lies-a-impot-taxes-societes-personnes.html",
-    "destination": "/test-templates-2026/fr/agence-revenu/services/impot/entreprises/sujets/entreprise-individuelle-societe-personnes/sujets-lies-a-impot-taxes-societes-personnes.html"
-  },
-  {
-    "origin": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/evenements-vie/faire-impots-personne-decedee/impots-depliant.html",
-    "destination": "/test-templates-2026/fr/agence-revenu/services/impot/particuliers/evenements-vie/faire-impots-personne-decedee/impots-depliant.html"
-  },
-  {
-    "origin": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/tout-votre-declaration-revenus/appuyer-la-demande.html",
-    "destination": "/test-templates-2026/fr/agence-revenu/services/impot/particuliers/sujets/tout-votre-declaration-revenus/appuyer-la-demande.html"
-  },
-  {
     "origin": "https://www.canada.ca/fr/services/impots/impot-sur-le-revenu/impot-sur-le-revenu-des-particuliers/qui-produire-declaration-revenus.html",
     "destination": "/test-templates-2026/fr/services/impots/impot-sur-le-revenu/impot-sur-le-revenu-des-particuliers/qui-produire-declaration-revenus.html"
-  },
-  {
-    "origin": "https://www.canada.ca/fr/agence-revenu/services/impot/entreprises/sujets/retenues-paie.html",
-    "destination": "/test-templates-2026/fr/agence-revenu/services/impot/entreprises/sujets/retenues-paie.html"
   }
 ]
