@@ -457,7 +457,7 @@ p.visible-action {
 <div class="container"></div>
 
 <script>
-document.addEventListener("wb-ready.wb", function(){
+document.addEventListener("DOMContentLoaded", function () {
 
 /*Binds a navigation button for keyboard/screen readers to skip to the section navigation menu at the top of the template page */
 		(function( $, document, wb ) {
@@ -483,7 +483,7 @@ if($('.gcnav-menu').length> 0){
 });
 </script>
 <script>
-document.addEventListener("wb-ready.wb", function(){
+document.addEventListener("DOMContentLoaded", function () {
 
         $(".action-checkbox").change(function() {
             if ($('.action-checkbox:checked').length == $('.action-checkbox').length) {
